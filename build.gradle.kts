@@ -22,7 +22,7 @@ spotless {
 }
 
 repositories {
-    mavenLocal()
+    maven("https://repo.pvp.expert/snapshots")
     maven("https://repo.papermc.io/repository/maven-public/")
 }
 
